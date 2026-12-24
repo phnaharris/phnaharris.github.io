@@ -9,7 +9,7 @@ tags:
   - csharp
   - fundamentals
   - vietnamese
-ogImage: ""
+ogImage: "public/assets/blog/2021-10-27-interface-vs-abstract-class/ogImage.png"
 description: Phân biệt giữa interface và abstract class trong C#.
 ---
 
