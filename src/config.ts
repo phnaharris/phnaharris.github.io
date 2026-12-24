@@ -32,18 +32,18 @@ export const SOCIALS: SocialObjects = [
     linkTitle: `${SITE.title} on GitLab`,
     active: true,
   },
-  {
-    name: "Facebook",
-    href: "https://facebook.com/phnaharris",
-    linkTitle: `${SITE.title} on Facebook`,
-    active: false,
-  },
-  {
-    name: "Instagram",
-    href: "https://instagram.com/phnaharris",
-    linkTitle: `${SITE.title} on Instagram`,
-    active: false,
-  },
+  // {
+  //   name: "Facebook",
+  //   href: "https://facebook.com/phnaharris",
+  //   linkTitle: `${SITE.title} on Facebook`,
+  //   active: false,
+  // },
+  // {
+  //   name: "Instagram",
+  //   href: "https://instagram.com/phnaharris",
+  //   linkTitle: `${SITE.title} on Instagram`,
+  //   active: false,
+  // },
   {
     name: "LinkedIn",
     href: "https://linkedin.com/in/phnaharris",
@@ -98,24 +98,24 @@ export const SOCIALS: SocialObjects = [
   //   linkTitle: `${SITE.title} on CodePen`,
   //   active: false,
   // },
-  {
-    name: "Discord",
-    href: "https://discordapp.com/users/764335980492226600",
-    linkTitle: `${SITE.title} on Discord`,
-    active: true,
-  },
+  // {
+  //   name: "Discord",
+  //   href: "https://discordapp.com/users/764335980492226600",
+  //   linkTitle: `${SITE.title} on Discord`,
+  //   active: true,
+  // },
   // {
   //   name: "Reddit",
   //   href: "https://github.com/phnaharris",
   //   linkTitle: `${SITE.title} on Reddit`,
   //   active: false,
   // },
-  {
-    name: "Skype",
-    href: "https://join.skype.com/invite/v5j1CcUAJ2QF",
-    linkTitle: `${SITE.title} on Skype`,
-    active: true,
-  },
+  // {
+  //   name: "Skype",
+  //   href: "https://join.skype.com/invite/v5j1CcUAJ2QF",
+  //   linkTitle: `${SITE.title} on Skype`,
+  //   active: true,
+  // },
   {
     name: "Telegram",
     href: "https://t.me/phnaharris",
